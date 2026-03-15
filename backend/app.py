@@ -42,9 +42,14 @@ def create_app():
     return app
 
 
+app = create_app()
+
 if __name__ == "__main__":
-    app = create_app()
     print("=" * 50)
+    print("  NutriTrack Backend API")
+    print("  Running at http://localhost:5000")
+    print("=" * 50)
+    app.run(debug=True, port=5000)
     print("  NutriTrack Backend API")
     print("  Running at http://localhost:5000")
     print("=" * 50)
