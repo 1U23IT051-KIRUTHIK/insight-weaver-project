@@ -1,0 +1,4 @@
+project_id = "zpyfbuhpfvyplvoltvop"
+
+[functions.analyze-food]
+verify_jwt = false
